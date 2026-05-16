@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── Backgrounds ── -->
+    <color name="bg_primary">#F8F0FF</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_elevated">#F0E6FF</color>
+
+    <!-- ── Separator ── -->
+    <color name="separator">#E8DCF5</color>
+
+    <!-- ── Gold System ── -->
+    <color name="gold_primary">#D4AF37</color>
+    <color name="gold_light">#E8CC6A</color>
+    <color name="gold_pale">#F5E8A8</color>
+    <color name="gold_dim">#2A2210</color>
+    <color name="gold_translucent">#22D4AF37</color>
+
+    <!-- ── Text ── -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#555577</color>
+    <color name="text_tertiary">#9999BB</color>
+
+    <!-- ── Shopping Theme ── -->
+    <color name="accent_primary">#8B2FC9</color>
+    <color name="accent_secondary">#FF6B8A</color>
+    <color name="accent_light">#E8D5FF</color>
+    <color name="accent_green">#25D366</color>
+    <color name="whatsapp_green">#25D366</color>
+    <color name="price_color">#C0392B</color>
+    <color name="badge_color">#FF6B8A</color>
+    <color name="cart_btn_bg">#8B2FC9</color>
+    <color name="banner_purple">#7B2AB5</color>
+    <color name="banner_lavender">#C87FE8</color>
+
+    <!-- ── Shimmer ── -->
+    <color name="shimmer_base">#EDE0FA</color>
+    <color name="shimmer_highlight">#F8F0FF</color>
+
+    <!-- ── Navigation ── -->
+    <color name="nav_inactive">#BBAACC</color>
+    <color name="nav_active">#8B2FC9</color>
+</resources>

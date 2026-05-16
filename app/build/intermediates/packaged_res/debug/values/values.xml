@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accent_green">#25D366</color>
+    <color name="accent_light">#E8D5FF</color>
+    <color name="accent_primary">#8B2FC9</color>
+    <color name="accent_secondary">#FF6B8A</color>
+    <color name="badge_color">#FF6B8A</color>
+    <color name="banner_lavender">#C87FE8</color>
+    <color name="banner_purple">#7B2AB5</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_elevated">#F0E6FF</color>
+    <color name="bg_primary">#F8F0FF</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="cart_btn_bg">#8B2FC9</color>
+    <color name="gold_dim">#2A2210</color>
+    <color name="gold_light">#E8CC6A</color>
+    <color name="gold_pale">#F5E8A8</color>
+    <color name="gold_primary">#D4AF37</color>
+    <color name="gold_translucent">#22D4AF37</color>
+    <color name="nav_active">#8B2FC9</color>
+    <color name="nav_inactive">#BBAACC</color>
+    <color name="price_color">#C0392B</color>
+    <color name="separator">#E8DCF5</color>
+    <color name="shimmer_base">#EDE0FA</color>
+    <color name="shimmer_highlight">#F8F0FF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#555577</color>
+    <color name="text_tertiary">#9999BB</color>
+    <color name="whatsapp_green">#25D366</color>
+    <dimen name="bottom_bar_height">96dp</dimen>
+    <dimen name="card_corner_radius">24dp</dimen>
+    <dimen name="card_elevation">0dp</dimen>
+    <dimen name="card_image_height">260dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="detail_image_height">480dp</dimen>
+    <dimen name="header_side_padding">20dp</dimen>
+    <dimen name="header_top_padding">60dp</dimen>
+    <dimen name="page_horizontal_margin">20dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">36dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">56dp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_display">38sp</dimen>
+    <dimen name="text_headline">28sp</dimen>
+    <dimen name="text_overline">11sp</dimen>
+    <dimen name="text_subtitle">17sp</dimen>
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="timeline_image_height">200dp</dimen>
+    <string name="app_name">ShilpaKala</string>
+    <string name="back">Back</string>
+    <string name="nav_about">Heritage</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_home">Gallery</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_timeline">Journey</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="sculpture_image_desc">Sculpture image</string>
+    <string name="step_image_desc">Process step image</string>
+    <style name="BottomNavStyle" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+    <style name="Theme.ShilpaKala" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_primary</item>
+        <item name="colorPrimaryVariant">@color/banner_purple</item>
+        <item name="colorOnPrimary">@color/bg_surface</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:statusBarColor">@color/banner_purple</item>
+        <item name="android:navigationBarColor">@color/bg_surface</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" ns1:targetApi="o_mr1">true</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowSharedElementEnterTransition">@android:transition/move</item>
+        <item name="android:windowSharedElementExitTransition">@android:transition/move</item>
+        
+        <item name="elevationOverlayEnabled">false</item>
+    </style>
+</resources>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="56dp"
+        android:paddingBottom="40dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="शिल्पकला"
+            android:textColor="@color/gold_primary"
+            android:textSize="13sp"
+            android:letterSpacing="0.15"
+            android:fontFamily="sans-serif-medium" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Our Heritage"
+            android:textColor="@color/text_primary"
+            android:textSize="28sp"
+            android:fontFamily="serif"
+            android:textStyle="bold"
+            android:layout_marginTop="2dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="India's living tradition of stone and wood art"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Gold line -->
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@color/gold_dim" android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Mission -->
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="@color/bg_card"
+            app:cardElevation="6dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Our Mission"
+                    android:textColor="@color/gold_primary"
+                    android:textSize="18sp"
+                    android:fontFamily="serif"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="14sp"
+                    android:lineSpacingMultiplier="1.6"
+                    android:text="ShilpaKala bridges the gap between India\'s master artisans and art collectors worldwide. We work directly with sculptor families in Mahabalipuram, Rajasthan, Odisha, and Karnataka — preserving a 2,000-year-old craft while creating sustainable livelihoods.\n\nEvery sculpture we list is certified authentic, documented with the artisan\'s name, workshop location, and creation date — making each piece a living piece of Indian cultural history." />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@color/gold_dim" android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Styles grid heading -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Regional Carving Traditions"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
+            android:fontFamily="serif"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Style cards -->
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="@color/bg_card">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Dravidian (Tamil Nadu)" android:textColor="@color/gold_primary"
+                    android:textSize="15sp" android:fontFamily="serif" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textColor="@color/text_secondary"
+                    android:textSize="13sp" android:lineSpacingMultiplier="1.5"
+                    android:text="The most ancient and codified of Indian carving traditions, governed by the Āgama texts and Silpa Shastras. Characterised by towering gopuras, intricately layered niches, and the iconic Chola bronzes of dancing Shiva (Nataraja)." />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="@color/bg_card">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Hoysala (Karnataka)" android:textColor="@color/gold_primary"
+                    android:textSize="15sp" android:fontFamily="serif" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textColor="@color/text_secondary"
+                    android:textSize="13sp" android:lineSpacingMultiplier="1.5"
+                    android:text="Recognised by UNESCO, the Hoysala style (12th–14th century) is defined by its star-shaped platforms, dense sculptural programmes, and the soft chloritic schist stone that permits extraordinary detail. The Belur and Halebidu temples are its pinnacle." />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="@color/bg_card">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Orissan (Odisha)" android:textColor="@color/gold_primary"
+                    android:textSize="15sp" android:fontFamily="serif" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textColor="@color/text_secondary"
+                    android:textSize="13sp" android:lineSpacingMultiplier="1.5"
+                    android:text="The Kalinga style, epitomised by Konark's Sun Temple, features curvilinear shikharas and an encyclopaedic programme of erotic, divine, and animal sculptures. Pattachitra-influenced flat-relief panels are unique to this tradition." />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="@color/bg_card">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Rajasthani (Rajasthan)" android:textColor="@color/gold_primary"
+                    android:textSize="15sp" android:fontFamily="serif" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textColor="@color/text_secondary"
+                    android:textSize="13sp" android:lineSpacingMultiplier="1.5"
+                    android:text="Using pure white Makrana marble (the same stone as the Taj Mahal) and rich pink Jodhpur sandstone, Rajasthani sculptors are renowned for their jali (lattice) work, inlay decoration (pietra dura), and refined Jain temple sculpture." />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Contact -->
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="@color/gold_primary">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Connect With Us" android:textColor="@color/bg_primary"
+                    android:textSize="18sp" android:fontFamily="serif" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textColor="@color/bg_primary"
+                    android:textSize="13sp" android:lineSpacingMultiplier="1.5"
+                    android:text="Contact us via WhatsApp for custom commissions, bulk orders, or to speak directly with an artisan.\n\n+91 63624 67440\nshilpakala.art@gmail.com" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

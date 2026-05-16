@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylised "SK" monogram on gold background -->
+    <path
+        android:fillColor="#0D0D0D"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M34,34 L34,74 L42,74 L42,57 L55,74 L65,74 L50,54 L64,34 L54,34 L42,50 L42,34 Z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M68,34 L68,74 L76,74 L76,34 Z" />
+</vector>

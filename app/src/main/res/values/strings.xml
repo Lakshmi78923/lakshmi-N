@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShilpaKala</string>
+    <string name="sculpture_image_desc">Sculpture image</string>
+    <string name="step_image_desc">Process step image</string>
+    <string name="back">Back</string>
+    <string name="nav_home">Gallery</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_timeline">Journey</string>
+    <string name="nav_about">Heritage</string>
+</resources>

@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/item_admin_sculpture.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_admin_sculpture.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/fragment_cart.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_cart.xml"
+    },
+    {
+        "merged": "com.shilpakala.app-mergeDebugResources-49:/layout/item_admin_sculpture.xml",
+        "source": "com.shilpakala.app-main-52:/layout/item_admin_sculpture.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/activity_admin_login.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_admin_login.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/item_timeline.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_timeline.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/item_sculpture.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_sculpture.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/fragment_about.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/fragment_orders.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_orders.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/item_cart.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_cart.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/item_shimmer.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_shimmer.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/fragment_wishlist.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_wishlist.xml"
+    },
+    {
+        "merged": "com.shilpakala.app-mergeDebugResources-49:/layout/activity_admin_edit.xml",
+        "source": "com.shilpakala.app-main-52:/layout/activity_admin_edit.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/fragment_home.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/activity_detail.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/fragment_timeline.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_timeline.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/activity_admin_edit.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_admin_edit.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-mergeDebugResources-49:/layout/activity_admin_dashboard.xml",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_admin_dashboard.xml"
+    }
+]

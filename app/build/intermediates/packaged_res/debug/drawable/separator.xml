@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Apple-style separator: a hairline (0.5dp) horizontal rule.
+    Use as background on a View with height="1dp" (renders as hairline on hdpi+).
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/separator" />
+</shape>

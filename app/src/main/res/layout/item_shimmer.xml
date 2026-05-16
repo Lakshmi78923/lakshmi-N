@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="20dp"
+    app:cardUseCompatPadding="true"
+    app:cardElevation="10dp"
+    app:cardBackgroundColor="@color/bg_card">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Image placeholder -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:background="@color/shimmer_base" />
+
+        <!-- Title line -->
+        <View
+            android:layout_width="130dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/shimmer_rect" />
+
+        <!-- Gold rule placeholder -->
+        <View
+            android:layout_width="24dp"
+            android:layout_height="2dp"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/gold_dim" />
+
+        <!-- Price line -->
+        <View
+            android:layout_width="70dp"
+            android:layout_height="13dp"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/shimmer_rect" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

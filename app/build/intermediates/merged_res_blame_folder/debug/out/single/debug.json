@@ -1,0 +1,246 @@
+[
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_fragment_orders.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_orders.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_whatsapp.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_whatsapp.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_info.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_card_gradient.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/card_gradient.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_arrow_back.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_step_circle_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/step_circle_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_wishlist_border.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_wishlist_border.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_admin_glow_circle.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/admin_glow_circle.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_image_bottom_gradient.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/image_bottom_gradient.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_close.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_bottom_bar_gradient.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/bottom_bar_gradient.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_fragment_home.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_banner_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/banner_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_about.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_about.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/navigation_nav_graph.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_circle_button_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/circle_button_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_timeline_dashed_line.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/timeline_dashed_line.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_home.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_separator.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/separator.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/color_nav_item_color.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_outlined_button_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/outlined_button_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_activity_main.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_wishlist.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_wishlist.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_item_sculpture.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_sculpture.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/anim_slide_up_fade_in.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/anim/slide_up_fade_in.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_category_badge_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/category_badge_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_whatsapp_button_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/whatsapp_button_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_dims_pill_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/dims_pill_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_fragment_about.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_chip_selected_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/chip_selected_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_activity_admin_login.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_admin_login.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_gold_button_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/gold_button_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_fragment_wishlist.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_wishlist.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_chip_unselected_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/chip_unselected_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_item_timeline.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_timeline.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/menu_bottom_nav_menu.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_shimmer_rect.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/shimmer_rect.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_cart_button_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/cart_button_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_gold_dot.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/gold_dot.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_item_shimmer.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_shimmer.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_hero_gradient.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/hero_gradient.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_fragment_timeline.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_timeline.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_timeline.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_timeline.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_activity_detail.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_header_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/header_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_shimmer_placeholder.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/shimmer_placeholder.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_activity_admin_edit.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_admin_edit.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_item_cart.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_cart.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_orders.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_orders.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/anim_slide_down_fade_out.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/anim/slide_down_fade_out.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_search.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.shilpakala.app-merged_res-50:/layout_item_admin_sculpture.xml.flat",
+        "source": "com.shilpakala.app-main-52:/layout/item_admin_sculpture.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_fragment_cart.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/fragment_cart.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_item_admin_sculpture.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/item_admin_sculpture.xml"
+    },
+    {
+        "merged": "com.shilpakala.app-merged_res-50:/layout_activity_admin_edit.xml.flat",
+        "source": "com.shilpakala.app-main-52:/layout/activity_admin_edit.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_origin_chip_bg.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/origin_chip_bg.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/drawable_ic_cart.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/drawable/ic_cart.xml"
+    },
+    {
+        "merged": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-merged_res-50:/layout_activity_admin_dashboard.xml.flat",
+        "source": "/Users/appuredddy/.gradle/daemon/8.6/com.shilpakala.app-main-52:/layout/activity_admin_dashboard.xml"
+    }
+]

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Premium gold pill button.
+    Outer glow layer creates a luminous halo effect (Tesla/Apple CTA style).
+    Inner layer: tri-stop gold gradient (warm top → rich mid → deep base).
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Ambient glow -->
+    <item android:top="8dp" android:left="6dp" android:right="6dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#40D4AF37" />
+            <corners android:radius="40dp" />
+        </shape>
+    </item>
+    <!-- Button surface -->
+    <item android:bottom="8dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#EDD860"
+                android:centerColor="#D4AF37"
+                android:endColor="#A87C1B"
+                android:angle="270" />
+            <corners android:radius="40dp" />
+        </shape>
+    </item>
+</layer-list>
